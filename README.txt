@@ -49,7 +49,7 @@ de notas con autenticación, incluyendo casos positivos y negativos.
 ### Con Newman
 
 # Correr la colección
-newman run "Expandtesting - Flujo completo.postman_collection.json" \
+``` newman run "Expandtesting - Flujo completo.postman_collection.json" \
   -e "practiceExpandtesting.postman_environment.json" \
   -r htmlextra,cli \
   --reporter-htmlextra-export reporte.html
